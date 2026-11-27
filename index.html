@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dabinkoa Djaname — Portfolio d'architecture</title>
+<meta name="description" content="Portfolio de Dabinkoa Djaname, élève architecte à l'École Nationale d'Architecture de Fès : une fabrique culturelle à Assilah, un centre d'oncologie et un immeuble d'habitat à Fès.">
+<meta property="og:title" content="Dabinkoa Djaname — Portfolio d'architecture">
+<meta property="og:description" content="Une fabrique culturelle à Assilah, un centre d'oncologie et un immeuble d'habitat à Fès.">
+<meta property="og:image" content="images/assilah-dome.jpg">
+<meta name="theme-color" content="#1E3FAE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="#accueil" class="logo" aria-label="Retour en haut">D<span>D</span></a>
+  <nav class="nav" id="nav">
+    <a href="#assilah" class="n-blue">Assilah</a>
+    <a href="#oncologie" class="n-rasp">Oncologie</a>
+    <a href="#immeuble" class="n-green">Habitat</a>
+    <a href="#contact" class="n-contact">Contact</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- ================= ACCUEIL ================= -->
+  <section class="hero" id="accueil">
+    <div class="hero-text">
+      <h1 class="hero-name"><span>Dabinkoa</span><span>Djaname</span></h1>
+      <p class="hero-sub">Élève architecte à l'École Nationale d'Architecture de Fès. Une fabrique culturelle à Assilah, un centre d'oncologie et un immeuble d'habitat à Fès.</p>
+      <a href="#projets" class="btn-sun">Voir les projets</a>
+    </div>
+    <div class="hero-door">
+      <span class="door-shadow" aria-hidden="true"></span>
+      <div class="door">
+        <img src="images/assilah-dome.jpg" alt="Dôme aux vitraux colorés des Bulles d'Assilah, au crépuscule">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LES TROIS PROJETS ================= -->
+  <section class="index" id="projets">
+    <div class="wrap">
+      <h2 class="index-title">Trois projets, trois échelles</h2>
+      <div class="index-grid">
+        <a href="#assilah" class="tile c-blue">
+          <span class="tile-door"><img src="images/assilah-spectacle.jpg" alt="Spectacle sous le dôme vitré d'Assilah" loading="lazy"></span>
+          <span class="tile-num">01</span>
+          <span class="tile-title">Les Bulles d'Assilah</span>
+          <span class="tile-sub">Fabrique culturelle, Assilah</span>
+        </a>
+        <a href="#oncologie" class="tile c-rasp">
+          <span class="tile-door"><img src="images/oncologie-nuit.jpg" alt="Entrée éclairée du centre d'oncologie" loading="lazy"></span>
+          <span class="tile-num">02</span>
+          <span class="tile-title">Centre d'oncologie</span>
+          <span class="tile-sub">Santé, quartier Agdal à Fès</span>
+        </a>
+        <a href="#immeuble" class="tile c-green">
+          <span class="tile-door"><img src="images/immeuble-jour.jpg" alt="Immeuble aux balcons végétalisés" loading="lazy"></span>
+          <span class="tile-num">03</span>
+          <span class="tile-title">Immeuble résidentiel</span>
+          <span class="tile-sub">Habitat collectif, Fès</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 01 — ASSILAH ================= -->
+  <article class="project c-blue" id="assilah">
+    <header class="opener">
+      <div class="opener-text">
+        <span class="op-num">01</span>
+        <h2 class="op-title">Les Bulles d'Assilah</h2>
+        <p class="op-sub">Fabrique culturelle, Assilah</p>
+        <p class="op-intro">Ville d'art connue pour son festival culturel international, Assilah accueille ici une fabrique culturelle ouverte sur la ville. Le projet relie des volumes en dôme par un ruban végétalisé continu, autour de bassins qui rafraîchissent le site.</p>
+      </div>
+      <div class="opener-door">
+        <span class="door-shadow" aria-hidden="true"></span>
+        <div class="door"><img src="images/assilah-entree.jpg" alt="Entrée des Bulles d'Assilah au coucher du soleil" loading="lazy"></div>
+      </div>
+    </header>
+
+    <button class="zoom collage" data-src="images/assilah-facade.jpg" data-caption="Les Bulles d'Assilah, façade principale">
+      <img src="images/assilah-facade.jpg" alt="Façade principale : deux dômes vitrés bleus derrière un front bâti à claustras" loading="lazy">
+    </button>
+
+    <div class="wrap">
+      <div class="story">
+        <div class="story-site">
+          <h3>Analyse du site</h3>
+          <p class="story-lead">Un site exposé, à apaiser</p>
+          <p><strong>Contraintes.</strong> La N1 et une station-service exposent le terrain à la surchauffe, à la pollution et à l'insécurité. Le cimetière Sidi Yacour, mitoyen, demande une insertion calme et respectueuse.</p>
+          <p><strong>Réponse.</strong> Une architecture passive qui se protège des nuisances de la route, s'oriente selon la course du soleil et les vents dominants, et s'ouvre sur un paysage intérieur serein.</p>
+        </div>
+        <div class="story-concept">
+          <h3>Concept</h3>
+          <p class="concept-big">La goutte d'eau et le jeu de billes</p>
+          <p>Le projet croise deux images&nbsp;: la goutte d'eau, pour la fluidité et le mouvement, et le jeu de billes, pour la dispersion ludique des éléments. Leur combinaison donne un plateau des flux&nbsp;:</p>
+          <ul class="ticks">
+            <li>les volumes principaux deviennent des pôles d'activité&nbsp;;</li>
+            <li>un ruban végétalisé les relie et assure la continuité du parcours&nbsp;;</li>
+            <li>des bassins apportent respiration et fraîcheur&nbsp;;</li>
+            <li>le paysage intégré crée des espaces de rencontre.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <button class="zoom wide" data-src="images/assilah-aerienne.jpg" data-caption="Vue aérienne : le ruban végétalisé et les dômes"><img src="images/assilah-aerienne.jpg" alt="Vue aérienne du ruban végétalisé reliant les dômes" loading="lazy"></button>
+        <button class="zoom" data-src="images/assilah-dome.jpg" data-caption="Le dôme aux vitraux et les bassins"><img src="images/assilah-dome.jpg" alt="Dôme aux vitraux colorés au crépuscule" loading="lazy"></button>
+        <button class="zoom" data-src="images/assilah-bassins.jpg" data-caption="Bassins et ruban bâti"><img src="images/assilah-bassins.jpg" alt="Bassins sinueux au pied d'un volume courbe" loading="lazy"></button>
+        <button class="zoom wide" data-src="images/assilah-spectacle.jpg" data-caption="Spectacle sous le dôme"><img src="images/assilah-spectacle.jpg" alt="Public assistant à un spectacle sous le dôme vitré" loading="lazy"></button>
+        <button class="zoom wide" data-src="images/assilah-entree.jpg" data-caption="Entrée au coucher du soleil"><img src="images/assilah-entree.jpg" alt="Entrée des Bulles d'Assilah au coucher du soleil" loading="lazy"></button>
+        <button class="zoom" data-src="images/assilah-jardin.jpg" data-caption="Jardin intérieur"><img src="images/assilah-jardin.jpg" alt="Banc courbe dans le jardin intérieur" loading="lazy"></button>
+      </div>
+
+      <div class="planches">
+        <h3>Planches</h3>
+        <div class="pl-grid">
+          <button class="zoom planche" data-src="images/planche-assilah-analyse.jpg" data-caption="Analyse du site et concept"><img src="images/planche-assilah-analyse.jpg" alt="Planche d'analyse et de concept" loading="lazy"><span>Analyse et concept</span></button>
+          <button class="zoom planche" data-src="images/planche-assilah-plans.jpg" data-caption="Plans"><img src="images/planche-assilah-plans.jpg" alt="Planche des plans" loading="lazy"><span>Plans</span></button>
+          <button class="zoom planche" data-src="images/planche-assilah-coupes.jpg" data-caption="Coupes"><img src="images/planche-assilah-coupes.jpg" alt="Planche des coupes" loading="lazy"><span>Coupes</span></button>
+          <button class="zoom planche" data-src="images/planche-assilah-facades.jpg" data-caption="Façades"><img src="images/planche-assilah-facades.jpg" alt="Planche des façades" loading="lazy"><span>Façades</span></button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ================= 02 — ONCOLOGIE ================= -->
+  <article class="project c-rasp" id="oncologie">
+    <header class="opener">
+      <div class="opener-text">
+        <span class="op-num">02</span>
+        <h2 class="op-title">Centre d'oncologie</h2>
+        <p class="op-sub">Santé, quartier Agdal à Fès</p>
+        <p class="op-intro">Le centre s'implante dans un jardin public du quartier Agdal. Son plan concentrique, inspiré de la propagation des ondes et de la mitose cellulaire, organise les soins autour d'un cœur lumineux et redonne au jardin sa fonction de lieu de vie.</p>
+      </div>
+      <div class="opener-door">
+        <span class="door-shadow" aria-hidden="true"></span>
+        <div class="door"><img src="images/oncologie-hall.jpg" alt="Hall d'accueil aux fentes verticales lumineuses" loading="lazy"></div>
+      </div>
+    </header>
+
+    <button class="zoom collage" data-src="images/oncologie-facade.jpg" data-caption="Centre d'oncologie, façade d'entrée">
+      <img src="images/oncologie-facade.jpg" alt="Façade d'entrée courbe en pierre, percée de cercles, avec deux grandes arches" loading="lazy">
+    </button>
+
+    <div class="wrap">
+      <div class="story">
+        <div class="story-site">
+          <h3>Analyse du site</h3>
+          <p class="story-lead">Un jardin à requalifier</p>
+          <p>Actions d'aménagement proposées&nbsp;:</p>
+          <ul class="ticks">
+            <li>répartition de la végétation sur le site&nbsp;;</li>
+            <li>stationnement réglementé&nbsp;;</li>
+            <li>élargissement des voies&nbsp;;</li>
+            <li>création d'aires de jeux&nbsp;;</li>
+            <li>mise en valeur des espèces existantes&nbsp;;</li>
+            <li>poste de sécurité dans le jardin.</li>
+          </ul>
+        </div>
+        <div class="story-concept">
+          <h3>Concept</h3>
+          <p class="concept-big">Ondes positives et mitose</p>
+          <p>Deux images guident le projet&nbsp;: la propagation d'ondes positives, qui diffusent l'énergie du centre vers le quartier, et la mitose des cellules, symbole de vie et de régénération.</p>
+          <p>Elles se traduisent par un plan en anneaux concentriques&nbsp;: les espaces de soins s'enroulent autour d'un patio central, et le jardin prolonge ces ondes dans le paysage.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <button class="zoom wide" data-src="images/oncologie-nuit.jpg" data-caption="Entrée du centre, de nuit"><img src="images/oncologie-nuit.jpg" alt="Entrée éclairée du centre d'oncologie de nuit" loading="lazy"></button>
+        <button class="zoom" data-src="images/oncologie-hall.jpg" data-caption="Hall d'accueil"><img src="images/oncologie-hall.jpg" alt="Hall aux fentes verticales lumineuses et banquette" loading="lazy"></button>
+        <button class="zoom" data-src="images/oncologie-accueil.jpg" data-caption="Banque d'accueil"><img src="images/oncologie-accueil.jpg" alt="Banque d'accueil devant une grande baie vitrée" loading="lazy"></button>
+        <button class="zoom wide" data-src="images/oncologie-jour.jpg" data-caption="Vue d'ensemble, de jour"><img src="images/oncologie-jour.jpg" alt="Vue d'ensemble du centre de jour" loading="lazy"></button>
+        <button class="zoom wide" data-src="images/oncologie-chambres.jpg" data-caption="Circulation, chambre et consultation"><img src="images/oncologie-chambres.jpg" alt="Trois vues intérieures : couloir, chambre, consultation" loading="lazy"></button>
+        <button class="zoom" data-src="images/oncologie-attente.jpg" data-caption="Espace d'attente"><img src="images/oncologie-attente.jpg" alt="Espace d'attente baigné de lumière" loading="lazy"></button>
+      </div>
+
+      <div class="planches">
+        <h3>Planches</h3>
+        <div class="pl-grid">
+          <button class="zoom planche" data-src="images/planche-oncologie-analyse.jpg" data-caption="Analyse du site et concept"><img src="images/planche-oncologie-analyse.jpg" alt="Planche d'analyse et de concept" loading="lazy"><span>Analyse et concept</span></button>
+          <button class="zoom planche" data-src="images/planche-oncologie-plans.jpg" data-caption="Plans"><img src="images/planche-oncologie-plans.jpg" alt="Planche des plans concentriques" loading="lazy"><span>Plans</span></button>
+          <button class="zoom planche" data-src="images/planche-oncologie-coupes.jpg" data-caption="Coupes"><img src="images/planche-oncologie-coupes.jpg" alt="Planche des coupes" loading="lazy"><span>Coupes</span></button>
+          <button class="zoom planche" data-src="images/planche-oncologie-facades.jpg" data-caption="Façades"><img src="images/planche-oncologie-facades.jpg" alt="Planche des façades" loading="lazy"><span>Façades</span></button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ================= 03 — IMMEUBLE ================= -->
+  <article class="project c-green" id="immeuble">
+    <header class="opener">
+      <div class="opener-text">
+        <span class="op-num">03</span>
+        <h2 class="op-title">Immeuble résidentiel</h2>
+        <p class="op-sub">Habitat collectif, Fès</p>
+        <p class="op-intro">Sur un carrefour très visible d'une zone en restructuration, l'immeuble adopte un plan triangulaire aux angles arrondis, organisé autour d'un noyau central. Brise-soleil verticaux en bois, balcons filants végétalisés et toiture-jardin débordante proposent une nouvelle image de l'habitat.</p>
+      </div>
+      <div class="opener-door">
+        <span class="door-shadow" aria-hidden="true"></span>
+        <div class="door"><img src="images/immeuble-nuit.jpg" alt="L'immeuble éclairé de nuit" loading="lazy"></div>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <button class="zoom cover" data-src="images/immeuble-jour.jpg" data-caption="Immeuble résidentiel, vue d'ensemble">
+        <img src="images/immeuble-jour.jpg" alt="Immeuble aux balcons végétalisés et toiture-jardin débordante" loading="lazy">
+      </button>
+
+      <div class="story">
+        <div class="story-site">
+          <h3>Analyse du site</h3>
+          <p class="story-lead">Un carrefour en mutation</p>
+          <dl class="swot">
+            <div><dt>Forces</dt><dd>Forte visibilité, point stratégique de Fès. Proximité des équipements.</dd></div>
+            <div><dt>Faiblesses</dt><dd>Congestion routière. Accès direct au site difficile.</dd></div>
+            <div><dt>Opportunités</dt><dd>Zone en pleine restructuration. Nouvelle vision de l'habitat.</dd></div>
+            <div><dt>Menaces</dt><dd>Contraintes administratives.</dd></div>
+          </dl>
+        </div>
+        <div class="story-concept">
+          <h3>Concept</h3>
+          <p class="concept-big">Trois cercles, un noyau</p>
+          <div class="trio" role="img" aria-label="Schéma : trois cercles qui se recoupent — résidents, population, administration">
+            <span class="c1">Résidents</span>
+            <span class="c2">Population</span>
+            <span class="c3">Administration</span>
+          </div>
+          <p>Le plan triangulaire aux angles arrondis s'organise autour d'un noyau central&nbsp;; le rez-de-chaussée accueille les espaces communs.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <button class="zoom wide" data-src="images/immeuble-nuit.jpg" data-caption="L'immeuble de nuit"><img src="images/immeuble-nuit.jpg" alt="Immeuble éclairé de nuit entre les palmiers" loading="lazy"></button>
+        <button class="zoom" data-src="images/immeuble-lobby.jpg" data-caption="Salon du rez-de-chaussée"><img src="images/immeuble-lobby.jpg" alt="Salon en rotin devant une façade vitrée" loading="lazy"></button>
+        <button class="zoom" data-src="images/immeuble-salon.jpg" data-caption="Espace commun"><img src="images/immeuble-salon.jpg" alt="Espace commun avec piano et mur en pierre" loading="lazy"></button>
+        <button class="zoom wide" data-src="images/immeuble-rue.jpg" data-caption="Vue depuis le carrefour"><img src="images/immeuble-rue.jpg" alt="L'immeuble vu depuis le carrefour" loading="lazy"></button>
+        <button class="zoom wide" data-src="images/immeuble-hall.jpg" data-caption="Hall d'entrée"><img src="images/immeuble-hall.jpg" alt="Hall d'entrée aux murs de pierre" loading="lazy"></button>
+        <button class="zoom" data-src="images/immeuble-parking.jpg" data-caption="Parking en sous-sol"><img src="images/immeuble-parking.jpg" alt="Parking souterrain" loading="lazy"></button>
+      </div>
+
+      <div class="planches">
+        <h3>Planches</h3>
+        <div class="pl-grid">
+          <button class="zoom planche" data-src="images/planche-immeuble-analyse.jpg" data-caption="Analyse du site et concept"><img src="images/planche-immeuble-analyse.jpg" alt="Planche d'analyse et de concept" loading="lazy"><span>Analyse et concept</span></button>
+          <button class="zoom planche" data-src="images/planche-immeuble-plans.jpg" data-caption="Plans : sous-sol, rez-de-chaussée, étages courants"><img src="images/planche-immeuble-plans.jpg" alt="Planche des plans d'étage" loading="lazy"><span>Plans</span></button>
+          <button class="zoom planche" data-src="images/planche-immeuble-coupes.jpg" data-caption="Coupes AA, BB, CC, C1C1"><img src="images/planche-immeuble-coupes.jpg" alt="Planche des coupes" loading="lazy"><span>Coupes</span></button>
+          <button class="zoom planche" data-src="images/planche-immeuble-facades.jpg" data-caption="Façades"><img src="images/planche-immeuble-facades.jpg" alt="Planche des façades" loading="lazy"><span>Façades</span></button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-text">
+      <h2 class="contact-title">Écrire à Dabinkoa</h2>
+      <p class="contact-lead">Pour échanger autour d'un projet, d'un stage ou d'une candidature.</p>
+      <div class="contact-links">
+        <a href="mailto:djanamedabinkoa@gmail.com" class="c-link c-mail">djanamedabinkoa@gmail.com</a>
+        <div class="c-row">
+          <a href="https://www.linkedin.com/in/dabinkoa-djaname-6572283b3/" class="c-pill" target="_blank" rel="noopener">Profil LinkedIn</a>
+          <a href="portfolio.pdf" class="c-pill" target="_blank" rel="noopener">Télécharger le portfolio PDF (17 Mo)</a>
+        </div>
+      </div>
+      </div>
+      <div class="contact-door">
+        <span class="door-shadow" aria-hidden="true"></span>
+        <div class="door"><img src="images/assilah-jardin.jpg" alt="Banc courbe dans le jardin intérieur des Bulles d'Assilah" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="merci">Merci</p>
+  <div class="foot-row">
+    <span>© 2026 Dabinkoa Djaname, ENA Fès</span>
+    <span><a href="mailto:djanamedabinkoa@gmail.com">Email</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/dabinkoa-djaname-6572283b3/" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+
+<!-- Visionneuse plein écran -->
+<dialog class="lightbox" id="lightbox" aria-label="Image agrandie">
+  <button class="lb-close" aria-label="Fermer">×</button>
+  <button class="lb-nav lb-prev" aria-label="Image précédente">‹</button>
+  <figure>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" aria-label="Image suivante">›</button>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
